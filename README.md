@@ -1,4 +1,10 @@
-## Hi there 👋
+this is a space to host some creative projects I have worked on over the years.
+
+i work as a data center technician by trade, but have always been interested in programming.
+
+i'm interested in projects that combine technology and art.
+
+
 
 <!--
 **DM253/dm253** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
